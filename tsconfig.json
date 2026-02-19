@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", // Modern JavaScript features
+    "module": "Node16", // Node.js module systeem
+    "moduleResolution": "Node16", // Hoe imports worden gevonden
+    "outDir": "./build", // Waar gecompileerde JS komt
+    "rootDir": "./src", // Waar je TS broncode staat
+    "strict": true, // Strikte type checking (GOED!)
+    "esModuleInterop": true, // Beter import gedrag
+    "skipLibCheck": true // Snellere compilatie
+  },
+  "include": ["src/**/*"], // Compileer alles in src/
+  "exclude": ["node_modules"] // Negeer dependencies
+}
